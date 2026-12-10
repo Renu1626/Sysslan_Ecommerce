@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sysslan Shop - E-Commerce Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🛍️ Sysslan Shop</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+<span id="cart">🛒 Cart: <b id="cartCount">0</b></span>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+<h2>Best Deals, Best Quality!</h2>
+<p>Electronics, Clothing & Accessories - Anni okate chota.</p>
+</section>
+
+<section id="products">
+<h2>Our Products</h2>
+<div class="products-grid">
+
+<div class="product-card">
+<img src="https://via.placeholder.com/250x180?text=Headphones" alt="Headphones">
+<span class="category">Electronics</span>
+<h3>Wireless Headphones</h3>
+<p class="desc">High quality sound with noise cancellation.</p>
+<p class="price">₹1,999</p>
+<p class="more-details" style="display:none;">Bluetooth 5.0, 30hrs Battery, Mic included.</p>
+<button class="details-btn" onclick="toggleDetails(this)">Show Details</button>
+<button class="add-btn" onclick="addToCart(this)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://via.placeholder.com/250x180?text=Smart+Watch" alt="Smart Watch">
+<span class="category">Electronics</span>
+<h3>Smart Watch</h3>
+<p class="desc">Track fitness, heart rate & notifications.</p>
+<p class="price">₹2,499</p>
+<p class="more-details" style="display:none;">1.8 inch Display, Water Resistant, 7 Days Battery.</p>
+<button class="details-btn" onclick="toggleDetails(this)">Show Details</button>
+<button class="add-btn" onclick="addToCart(this)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://via.placeholder.com/250x180?text=T-Shirt" alt="T-Shirt">
+<span class="category">Clothing</span>
+<h3>Cotton T-Shirt</h3>
+<p class="desc">Soft, comfortable premium cotton t-shirt.</p>
+<p class="price">₹499</p>
+<p class="more-details" style="display:none;">100% Cotton, All Sizes Available, Machine Washable.</p>
+<button class="details-btn" onclick="toggleDetails(this)">Show Details</button>
+<button class="add-btn" onclick="addToCart(this)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://via.placeholder.com/250x180?text=Shoes" alt="Shoes">
+<span class="category">Clothing</span>
+<h3>Running Shoes</h3>
+<p class="desc">Lightweight shoes for daily running.</p>
+<p class="price">₹1,299</p>
+<p class="more-details" style="display:none;">Anti-slip Sole, Breathable Mesh, Size 6-11.</p>
+<button class="details-btn" onclick="toggleDetails(this)">Show Details</button>
+<button class="add-btn" onclick="addToCart(this)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://via.placeholder.com/250x180?text=Sunglasses" alt="Sunglasses">
+<span class="category">Accessories</span>
+<h3>Stylish Sunglasses</h3>
+<p class="desc">UV protection with stylish frame.</p>
+<p class="price">₹799</p>
+<p class="more-details" style="display:none;">UV 400 Protection, Polarized Lens, Free Case.</p>
+<button class="details-btn" onclick="toggleDetails(this)">Show Details</button>
+<button class="add-btn" onclick="addToCart(this)">Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="https://via.placeholder.com/250x180?text=Backpack" alt="Backpack">
+<span class="category">Accessories</span>
+<h3>Travel Backpack</h3>
+<p class="desc">Spacious backpack with laptop compartment.</p>
+<p class="price">₹999</p>
+<p class="more-details" style="display:none;">30L Capacity, Waterproof, USB Charging Port.</p>
+<button class="details-btn" onclick="toggleDetails(this)">Show Details</button>
+<button class="add-btn" onclick="addToCart(this)">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+<p id="formMsg"></p>
+</form>
+</section>
+</main>
+
+<footer>
+<p><b>Sysslan Shop</b> | Kanchipuram, Tamil Nadu, India</p>
+<p>Email: info@sysslan.com | Website: www.sysslan.com</p>
+<p>© 2026 Sysslan IT Solutions. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
